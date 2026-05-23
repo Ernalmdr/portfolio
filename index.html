@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Eren Alemdar | Bilgisayar Mühendisi & Full Stack Developer</title>
+    <meta name="description" content="Muhammet Eren Alemdar - Bilgisayar Mühendisliği öğrencisi, Full Stack Developer. Otonom sistemler, CRM mimarileri ve web geliştirme projeleri.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="cursor-glow" id="cursorGlow"></div>
+    <canvas id="particleCanvas"></canvas>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#hero" class="nav-logo">
+                <span class="logo-bracket">&lt;</span>
+                <span class="logo-text">EA</span>
+                <span class="logo-bracket">/&gt;</span>
+            </a>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#hero" class="nav-link active" data-section="hero">Ana Sayfa</a></li>
+                <li><a href="#about" class="nav-link" data-section="about">Hakkımda</a></li>
+                <li><a href="#skills" class="nav-link" data-section="skills">Yetenekler</a></li>
+                <li><a href="#projects" class="nav-link" data-section="projects">Projeler</a></li>
+                <li><a href="#contact" class="nav-link" data-section="contact">İletişim</a></li>
+            </ul>
+            <button class="nav-toggle" id="navToggle" aria-label="Menüyü aç/kapat">
+                <span class="hamburger-line"></span>
+                <span class="hamburger-line"></span>
+                <span class="hamburger-line"></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+        <div class="hero-content">
+            <div class="hero-badge animate-on-scroll">
+                <span class="badge-dot"></span>
+                <span>Yeni projelere açığım</span>
+            </div>
+            <h1 class="hero-title animate-on-scroll">
+                <span class="hero-greeting">Merhaba, ben</span>
+                <span class="hero-name">
+                    <span class="name-letter" style="--i:0">E</span><span class="name-letter" style="--i:1">r</span><span class="name-letter" style="--i:2">e</span><span class="name-letter" style="--i:3">n</span><span class="name-letter" style="--i:4"> </span><span class="name-letter" style="--i:5">A</span><span class="name-letter" style="--i:6">l</span><span class="name-letter" style="--i:7">e</span><span class="name-letter" style="--i:8">m</span><span class="name-letter" style="--i:9">d</span><span class="name-letter" style="--i:10">a</span><span class="name-letter" style="--i:11">r</span>
+                </span>
+            </h1>
+            <div class="hero-role animate-on-scroll">
+                <span class="role-prefix">&gt;</span>
+                <span class="typewriter" id="typewriter"></span>
+                <span class="typewriter-cursor">|</span>
+            </div>
+            <p class="hero-description animate-on-scroll">
+                Yazılım geliştirme, veri mimarileri ve otonom sistemler üzerine yoğunlaşan 
+                Bilgisayar Mühendisliği öğrencisi. Karmaşık veri akışlarını otomatize eden 
+                kurumsal altyapılar geliştirdim.
+            </p>
+            <div class="hero-cta animate-on-scroll">
+                <a href="#projects" class="btn btn-primary" id="btnProjects">
+                    <span>Projelerimi Gör</span>
+                    <i class="fas fa-arrow-right"></i>
+                </a>
+                <a href="#contact" class="btn btn-secondary" id="btnContact">
+                    <span>İletişime Geç</span>
+                    <i class="fas fa-envelope"></i>
+                </a>
+            </div>
+            <div class="hero-social animate-on-scroll">
+                <a href="https://github.com/Ernalmdr" target="_blank" rel="noopener" class="social-link" id="socialGithub" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                <a href="https://linkedin.com/in/erenalemdar" target="_blank" rel="noopener" class="social-link" id="socialLinkedin" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                <a href="mailto:ernalmdr@gmail.com" class="social-link" id="socialEmail" aria-label="E-posta"><i class="fas fa-envelope"></i></a>
+            </div>
+        </div>
+        <div class="hero-visual animate-on-scroll">
+            <div class="code-window">
+                <div class="code-header">
+                    <div class="code-dots">
+                        <span class="dot dot-red"></span>
+                        <span class="dot dot-yellow"></span>
+                        <span class="dot dot-green"></span>
+                    </div>
+                    <span class="code-filename">developer.ts</span>
+                </div>
+                <pre class="code-body"><code><span class="code-keyword">const</span> <span class="code-variable">developer</span> = {
+  <span class="code-property">ad</span>: <span class="code-string">"Eren Alemdar"</span>,
+  <span class="code-property">üniversite</span>: <span class="code-string">"İKÇÜ - Bilgisayar Müh."</span>,
+  <span class="code-property">odak</span>: [
+    <span class="code-string">"CRM Mimarileri"</span>,
+    <span class="code-string">"Otonom Sistemler"</span>,
+    <span class="code-string">"Web Geliştirme"</span>
+  ],
+  <span class="code-property">diller</span>: [
+    <span class="code-string">"Python"</span>, <span class="code-string">"TypeScript"</span>,
+    <span class="code-string">"C"</span>, <span class="code-string">"Java"</span>
+  ],
+  <span class="code-method">selamla</span>() {
+    <span class="code-keyword">return</span> <span class="code-string">`Hoş geldiniz! 🚀`</span>;
+  }
+};</code></pre>
+            </div>
+        </div>
+        <div class="scroll-indicator" id="scrollIndicator">
+            <div class="scroll-mouse"><div class="scroll-wheel"></div></div>
+            <span>Aşağı Kaydır</span>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="section about" id="about">
+        <div class="container">
+            <div class="section-header animate-on-scroll">
+                <span class="section-tag">&lt;hakkımda&gt;</span>
+                <h2 class="section-title">Hakkımda</h2>
+                <p class="section-subtitle">Kim olduğumu ve ne yaptığımı keşfedin</p>
+            </div>
+            <div class="about-grid">
+                <div class="about-image animate-on-scroll">
+                    <div class="image-frame">
+                        <div class="image-placeholder"><i class="fas fa-user-astronaut"></i></div>
+                        <div class="image-decoration"></div>
+                    </div>
+                </div>
+                <div class="about-text animate-on-scroll">
+                    <h3 class="about-heading">Mühendis Adayı & Geliştirici</h3>
+                    <p>
+                        İzmir Katip Çelebi Üniversitesi Bilgisayar Mühendisliği 2. sınıf öğrencisiyim. 
+                        Otonom araç sistemleri için görüntü işleme algoritmalarından, kurumsal seviyede 
+                        veritabanı mimarilerine kadar farklı alanlarda projeler geliştirdim.
+                    </p>
+                    <p>
+                        Karmaşık veri akışlarını otomatize eden kurumsal B2B CRM altyapıları geliştirdim. 
+                        AIESEC Türkiye'de CRM geliştiricisi olarak çalıştım, aynı zamanda TEKNOFEST 
+                        Hawkeye takımında yazılım ekip kaptanlığı yaptım.
+                    </p>
+                    <div class="about-stats">
+                        <div class="stat-item">
+                            <span class="stat-number" data-target="4">0</span><span class="stat-suffix">+</span>
+                            <span class="stat-label">Proje</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number" data-target="2">0</span><span class="stat-suffix">+</span>
+                            <span class="stat-label">Yıl Deneyim</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number" data-target="5">0</span><span class="stat-suffix">+</span>
+                            <span class="stat-label">Teknoloji</span>
+                        </div>
+                    </div>
+                    <a href="#contact" class="btn btn-primary" id="btnAboutContact">
+                        <span>Birlikte Çalışalım</span>
+                        <i class="fas fa-handshake"></i>
+                    </a>
+                </div>
+            </div>
+            <div class="section-footer animate-on-scroll"><span class="section-tag">&lt;/hakkımda&gt;</span></div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="section skills" id="skills">
+        <div class="container">
+            <div class="section-header animate-on-scroll">
+                <span class="section-tag">&lt;yetenekler&gt;</span>
+                <h2 class="section-title">Teknik Yetenekler</h2>
+                <p class="section-subtitle">Kullandığım teknolojiler ve araçlar</p>
+            </div>
+            <div class="skills-grid">
+                <div class="skill-category animate-on-scroll">
+                    <div class="category-icon"><i class="fas fa-code"></i></div>
+                    <h3 class="category-title">Programlama Dilleri</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Python</span>
+                        <span class="skill-tag">C</span>
+                        <span class="skill-tag">C#</span>
+                        <span class="skill-tag">Java</span>
+                        <span class="skill-tag">TypeScript</span>
+                    </div>
+                </div>
+                <div class="skill-category animate-on-scroll">
+                    <div class="category-icon"><i class="fas fa-brain"></i></div>
+                    <h3 class="category-title">AI & Veri Bilimi</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">PyTorch</span>
+                        <span class="skill-tag">TensorFlow</span>
+                        <span class="skill-tag">Pandas</span>
+                        <span class="skill-tag">YOLO</span>
+                    </div>
+                </div>
+                <div class="skill-category animate-on-scroll">
+                    <div class="category-icon"><i class="fas fa-tools"></i></div>
+                    <h3 class="category-title">Araçlar & Teknolojiler</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Git / GitHub</span>
+                        <span class="skill-tag">Veritabanı Mimarisi</span>
+                        <span class="skill-tag">API Entegrasyonları</span>
+                        <span class="skill-tag">Web Geliştirme</span>
+                    </div>
+                </div>
+            </div>
+            <div class="section-footer animate-on-scroll"><span class="section-tag">&lt;/yetenekler&gt;</span></div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="section projects" id="projects">
+        <div class="container">
+            <div class="section-header animate-on-scroll">
+                <span class="section-tag">&lt;projeler&gt;</span>
+                <h2 class="section-title">Projeler & Deneyim</h2>
+                <p class="section-subtitle">Geliştirdiğim projeler ve çalışma deneyimlerim</p>
+            </div>
+            <div class="projects-grid">
+                <article class="project-card animate-on-scroll" id="project1">
+                    <div class="project-image">
+                        <div class="project-image-placeholder" style="--accent: #6366f1;"><i class="fas fa-building"></i></div>
+                        <div class="project-overlay">
+                            <a href="https://www.aiesecrm.com/" target="_blank" class="project-link" aria-label="Canlı Demo"><i class="fas fa-external-link-alt"></i></a>
+                            <a href="https://github.com/Ernalmdr" target="_blank" class="project-link" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <div class="project-badge">AIESEC Türkiye</div>
+                        <h3 class="project-title">B2B CRM Uygulaması</h3>
+                        <p class="project-description">
+                            Kurumun B2B operasyonlarını dijitalleştiren kapsamlı CRM mimarisi tasarladım. 
+                            Podio ve Expa sistemleri arası API entegrasyonları kurguladım, kullanıcı-müşteri 
+                            eşleştirme algoritmaları ve büyük ölçekli veritabanı altyapısı geliştirdim.
+                        </p>
+                        <div class="project-tech">
+                            <span class="tech-tag">API Entegrasyonu</span>
+                            <span class="tech-tag">Veritabanı</span>
+                            <span class="tech-tag">CRM</span>
+                            <span class="tech-tag">Otomasyon</span>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="project-card animate-on-scroll" id="project2">
+                    <div class="project-image">
+                        <div class="project-image-placeholder" style="--accent: #8b5cf6;"><i class="fas fa-jet-fighter-up"></i></div>
+                        <div class="project-overlay">
+                            <a href="https://github.com/Ernalmdr" target="_blank" class="project-link" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <div class="project-badge">TEKNOFEST - Hawkeye Takımı</div>
+                        <h3 class="project-title">Otonom İHA Yazılım Sistemi</h3>
+                        <p class="project-description">
+                            Silahlı İHA kategorisinde yazılım ekip kaptanı olarak otonom uçuş 
+                            ve kontrol sistemlerini geliştirdim. PyTorch ve TensorFlow ile hedef tespiti ve 
+                            takibi yapan görüntü işleme algoritmaları oluşturdum.
+                        </p>
+                        <div class="project-tech">
+                            <span class="tech-tag">Python</span>
+                            <span class="tech-tag">PyTorch</span>
+                            <span class="tech-tag">TensorFlow</span>
+                            <span class="tech-tag">YOLO</span>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="project-card animate-on-scroll" id="project3">
+                    <div class="project-image">
+                        <div class="project-image-placeholder" style="--accent: #ec4899;"><i class="fas fa-heartbeat"></i></div>
+                        <div class="project-overlay">
+                            <a href="https://vitacordis.vercel.app/" target="_blank" class="project-link" aria-label="Canlı Demo"><i class="fas fa-external-link-alt"></i></a>
+                            <a href="https://github.com/Ernalmdr" target="_blank" class="project-link" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <div class="project-badge">Uluslararası Kongre</div>
+                        <h3 class="project-title">Vita Cordis Web Uygulaması</h3>
+                        <p class="project-description">
+                            İzmir'de düzenlenen uluslararası kongre için tam kapsamlı web uygulamasının altyapısını geliştirdim. 
+                            Veritabanı mimarisini kurdum, hosting yönetimini ve SSL güvenlik entegrasyonlarını tamamladım.
+                        </p>
+                        <div class="project-tech">
+                            <span class="tech-tag">Next.js</span>
+                            <span class="tech-tag">Supabase</span>
+                            <span class="tech-tag">TypeScript</span>
+                            <span class="tech-tag">Vercel</span>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="project-card animate-on-scroll" id="project4">
+                    <div class="project-image">
+                        <div class="project-image-placeholder" style="--accent: #14b8a6;"><i class="fas fa-house-chimney"></i></div>
+                        <div class="project-overlay">
+                            <a href="#" class="project-link" aria-label="Canlı Demo"><i class="fas fa-external-link-alt"></i></a>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <div class="project-badge">Freelance</div>
+                        <h3 class="project-title">Marmara Villa Platform</h3>
+                        <p class="project-description">
+                            Kullanıcı dostu arayüze sahip bir villa kiralama platformunu sıfırdan geliştirerek 
+                            canlıya aldım. Tam kapsamlı web uygulaması olarak tasarladım.
+                        </p>
+                        <div class="project-tech">
+                            <span class="tech-tag">Web Geliştirme</span>
+                            <span class="tech-tag">Full Stack</span>
+                            <span class="tech-tag">UI/UX</span>
+                        </div>
+                    </div>
+                </article>
+            </div>
+            <div class="section-footer animate-on-scroll"><span class="section-tag">&lt;/projeler&gt;</span></div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section contact" id="contact">
+        <div class="container">
+            <div class="section-header animate-on-scroll">
+                <span class="section-tag">&lt;iletişim&gt;</span>
+                <h2 class="section-title">İletişim</h2>
+                <p class="section-subtitle">Bir projeniz mi var? Birlikte çalışalım!</p>
+            </div>
+            <div class="contact-grid">
+                <div class="contact-info animate-on-scroll">
+                    <h3 class="contact-heading">Bana Ulaşın</h3>
+                    <p class="contact-text">Yeni projeler, yaratıcı fikirler veya iş birliği için benimle iletişime geçebilirsiniz.</p>
+                    <div class="contact-details">
+                        <a href="mailto:ernalmdr@gmail.com" class="contact-item" id="contactEmail">
+                            <div class="contact-icon"><i class="fas fa-envelope"></i></div>
+                            <div><span class="contact-label">E-posta</span><span class="contact-value">ernalmdr@gmail.com</span></div>
+                        </a>
+                        <a href="tel:+905330662854" class="contact-item" id="contactPhone">
+                            <div class="contact-icon"><i class="fas fa-phone"></i></div>
+                            <div><span class="contact-label">Telefon</span><span class="contact-value">+90 533 066 28 54</span></div>
+                        </a>
+                        <a href="https://linkedin.com/in/erenalemdar" target="_blank" class="contact-item" id="contactLinkedin">
+                            <div class="contact-icon"><i class="fab fa-linkedin-in"></i></div>
+                            <div><span class="contact-label">LinkedIn</span><span class="contact-value">linkedin.com/in/erenalemdar</span></div>
+                        </a>
+                        <a href="https://github.com/Ernalmdr" target="_blank" class="contact-item" id="contactGithub">
+                            <div class="contact-icon"><i class="fab fa-github"></i></div>
+                            <div><span class="contact-label">GitHub</span><span class="contact-value">github.com/Ernalmdr</span></div>
+                        </a>
+                    </div>
+                </div>
+                <form class="contact-form animate-on-scroll" id="contactForm">
+                    <div class="form-group">
+                        <label for="formName" class="form-label">İsim</label>
+                        <input type="text" id="formName" class="form-input" placeholder="Adınız Soyadınız" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="formEmail" class="form-label">E-posta</label>
+                        <input type="email" id="formEmail" class="form-input" placeholder="ornek@email.com" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="formSubject" class="form-label">Konu</label>
+                        <input type="text" id="formSubject" class="form-input" placeholder="Proje hakkında...">
+                    </div>
+                    <div class="form-group">
+                        <label for="formMessage" class="form-label">Mesaj</label>
+                        <textarea id="formMessage" class="form-input form-textarea" placeholder="Mesajınızı yazın..." rows="5" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-full" id="btnSubmit">
+                        <span>Mesaj Gönder</span>
+                        <i class="fas fa-paper-plane"></i>
+                    </button>
+                </form>
+            </div>
+            <div class="section-footer animate-on-scroll"><span class="section-tag">&lt;/iletişim&gt;</span></div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <span class="logo-bracket">&lt;</span><span class="logo-text">EA</span><span class="logo-bracket">/&gt;</span>
+                </div>
+                <div class="footer-social">
+                    <a href="https://github.com/Ernalmdr" target="_blank" rel="noopener" class="social-link" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                    <a href="https://linkedin.com/in/erenalemdar" target="_blank" rel="noopener" class="social-link" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="mailto:ernalmdr@gmail.com" class="social-link" aria-label="E-posta"><i class="fas fa-envelope"></i></a>
+                </div>
+                <p class="footer-text">&copy; 2026 Eren Alemdar. Tüm hakları saklıdır. <span class="footer-heart">❤️</span> ile tasarlandı.</p>
+            </div>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
